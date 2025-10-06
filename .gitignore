@@ -1,0 +1,34 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Local configuration override (if you choose Option 2)
+**/App.local.config
+
+# Environment files
+.env
+.env.local
+
+# NuGet Packages
+*.nupkg
+packages/
+
+# Visual Studio cache/options directory
+.vs/
+
+# User-specific secrets
+secrets.config
